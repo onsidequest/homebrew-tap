@@ -8,10 +8,13 @@
 ## 설치 (Apple Silicon Mac, macOS 12 이상)
 
 ```
+brew tap onsidequest/tap
 brew install onsidequest/tap/teamux
 ```
 
-tmux는 함께 설치됩니다. Homebrew가 신뢰하지 않는 tap이라며 멈추면 `brew trust onsidequest/tap`을 실행하고 다시 설치하세요.
+tmux는 함께 설치됩니다. 이름을 줄이지 않고 그대로 쓰세요. `brew install teamux`처럼 줄이면 `Refusing to load formula`라며 멈출 수 있습니다. 그때는 `brew trust onsidequest/tap`을 실행하고 다시 설치하세요.
+
+Debian과 Ubuntu에서는 [apt 저장소](https://github.com/onsidequest/apt)로 설치하세요.
 
 [Claude Code](https://code.claude.com)를 따로 설치하고 로그인해야 합니다.
 

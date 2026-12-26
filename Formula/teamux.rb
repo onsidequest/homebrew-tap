@@ -1,14 +1,14 @@
 class Teamux < Formula
   desc "Run teams of AI coding agents in tmux with a pixel-art TUI"
   homepage "https://github.com/onsidequest/homebrew-tap"
-  url "https://github.com/onsidequest/homebrew-tap/releases/download/teamux-0.1.0/teamux-0.1.0.arm64_monterey.bottle.tar.gz"
-  version "0.1.0"
-  sha256 "1fc9b0a0364ed9606e1ecdad58e09ac577d68c78e6a8cd96730f8a814f75db92"
+  url "https://github.com/onsidequest/homebrew-tap/releases/download/teamux-0.1.1/teamux-0.1.1.arm64_monterey.bottle.tar.gz"
+  version "0.1.1"
+  sha256 "5c40aa4e6af7ebcd38c6d6877c7a38d898b79a81da4f1f2d02e3d8a2bd363097"
   license :cannot_represent
 
   bottle do
-    root_url "https://github.com/onsidequest/homebrew-tap/releases/download/teamux-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "1fc9b0a0364ed9606e1ecdad58e09ac577d68c78e6a8cd96730f8a814f75db92"
+    root_url "https://github.com/onsidequest/homebrew-tap/releases/download/teamux-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "5c40aa4e6af7ebcd38c6d6877c7a38d898b79a81da4f1f2d02e3d8a2bd363097"
   end
 
   depends_on arch: :arm64
