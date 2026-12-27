@@ -25,7 +25,7 @@ teamux team create myteam --dir <작업 폴더>
 teamux
 ```
 
-- Claude에게 팀 관리를 맡기려면: `teamux install-skill`
+- Claude에게 팀 관리를 맡기려면: 평소 쓰는 Claude에게 "teamux로 팀 만들어 줘"처럼 말하세요. 필요한 skill은 `teamux`를 처음 실행할 때 `~/.claude/skills/teamux`에 자동으로 설치되고 새 버전에서 갱신됩니다. 직접 고친 skill은 덮어쓰지 않습니다. 자동 설치 끄기: `teamux install-skill --off`, 다시 설치: `teamux install-skill`
 - 비서실 만들기: `teamux office create` (비서도 Claude 토큰을 씁니다)
 - Slack 연결: `teamux messenger add slack`
 
